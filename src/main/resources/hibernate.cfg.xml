@@ -1,0 +1,24 @@
+<?xml version = "1.0" encoding = "utf-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+        <!-- Set URL -->
+        <property name = "hibernate.connection.url">jdbc:postgresql://192.168.2.202:5432/demo45</property>
+        <!-- Set User Name -->
+        <property name = "hibernate.connection.username">user45</property>
+        <!-- Set Password -->
+        <property name = "hibernate.connection.password">XZSZNZ</property>
+        <!-- Set Driver Name -->
+        <property name = "hibernate.connection.driver_class">org.postgresql.Driver</property>
+        <property name = "hibernate.show_sql">true</property>
+        <!-- Optional: Auto-generate schema -->
+        <!-- <property name = "hibernate.hbm2ddl.auto">create</property> -->
+        <mapping class="ru.kurs.petrovkurs.model.Machines"/>
+        <mapping class="ru.kurs.petrovkurs.model.MaintenanceActs"/>
+        <mapping class="ru.kurs.petrovkurs.model.MaintenanceSchedule"/>
+        <mapping class="ru.kurs.petrovkurs.model.MaintenanceTypes"/>
+
+    </session-factory>
+</hibernate-configuration>
